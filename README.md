@@ -25,3 +25,9 @@ Every week of my GitHub activity is a building, and every day is a window. It re
 <p align="center">
   <img src="https://raw.githubusercontent.com/thilakshan2003/thilakshan2003/output/skyline.svg" alt="My GitHub contributions drawn as an animated city skyline" />
 </p>
+
+<p align="center">
+  <a href="https://img2num.dev/events/hacktoberfest-2026/">
+    <img src="https://img2num.dev/img/events/hacktoberfest-2026/badge.svg" alt="Img2Num contributor — Hacktoberfest 2026" height="120" />
+  </a>
+</p>
