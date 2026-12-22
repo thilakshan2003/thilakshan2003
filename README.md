@@ -2,7 +2,6 @@
   <img src="https://raw.githubusercontent.com/thilakshan2003/thilakshan2003/refs/heads/main/signature.svg" alt="Animated cursive signature" />
 </p>
 
----
 
 ### 👋 About me
 
